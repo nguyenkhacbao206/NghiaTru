@@ -1,0 +1,622 @@
+.frame {
+  background-color: #ffe9d0;
+  overflow-x: hidden;
+  width: 100%;
+  min-width: 2032px;
+  min-height: 20000px;
+  position: relative;
+}
+
+.frame .sa-thit-k {
+  position: absolute;
+  top: 0;
+  left: 56px;
+  width: 1920px;
+  height: 20000px;
+  background-color: #ffe9cf;
+  overflow: hidden;
+}
+
+.frame .component {
+  position: absolute;
+  top: 3289px;
+  left: 6746px;
+  width: 616px;
+  height: 616px;
+  display: flex;
+  flex-direction: column;
+}
+
+.frame .image {
+  margin-left: -1125.16%;
+  margin-right: 1131.01%;
+  flex: 1;
+  max-height: 582px;
+  margin-top: -3093px;
+  height: 582px;
+}
+
+.frame .ellipse {
+  flex: 1;
+  border-radius: 308px;
+  border: 2px solid;
+  border-color: #9f763f;
+}
+
+.frame .text-wrapper {
+  position: absolute;
+  top: 1943px;
+  left: 7648px;
+  width: 407px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 35px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .hng-yn-cch-iu {
+  position: absolute;
+  top: 196px;
+  left: -185px;
+  width: 2255px;
+  height: 561px;
+}
+
+.frame .khung {
+  position: absolute;
+  top: 0;
+  left: -810px;
+  width: 3555px;
+  height: 2041px;
+}
+
+.frame .group {
+  position: absolute;
+  top: 196px;
+  left: 625px;
+  width: 1926px;
+  height: 584px;
+}
+
+.frame .img {
+  position: absolute;
+  top: 196px;
+  left: 625px;
+  width: 1349px;
+  height: 336px;
+}
+
+.frame .div {
+  position: absolute;
+  top: 2041px;
+  left: calc(50.00% - 1772px);
+  width: 3558px;
+  height: 1966px;
+}
+
+.frame .group-2 {
+  position: absolute;
+  top: 51px;
+  left: 1076px;
+  width: 26px;
+  height: 28px;
+}
+
+.frame .mask-group {
+  position: absolute;
+  top: -1845px;
+  left: 627px;
+  width: 1131px;
+  height: 1131px;
+}
+
+.frame .mask-group-2 {
+  position: absolute;
+  top: -1845px;
+  left: 627px;
+  width: 1160px;
+  height: 1160px;
+}
+
+.frame .khung-2 {
+  position: absolute;
+  top: 4007px;
+  left: calc(50.00% - 1770px);
+  width: 3555px;
+  height: 1901px;
+}
+
+.frame .vector {
+  position: absolute;
+  width: 21.49%;
+  height: 27.46%;
+  top: -200.47%;
+  left: 17.58%;
+  object-fit: cover;
+}
+
+.frame .vector-2 {
+  position: absolute;
+  width: 21.52%;
+  height: 27.46%;
+  top: -200.47%;
+  left: 17.58%;
+  object-fit: cover;
+}
+
+.frame .khung-3 {
+  position: absolute;
+  top: 5908px;
+  left: -810px;
+  width: 3555px;
+  height: 1467px;
+}
+
+.frame .vector-3 {
+  position: absolute;
+  width: 25.29%;
+  height: 29.11%;
+  top: -389.37%;
+  left: 17.58%;
+}
+
+.frame .vector-4 {
+  position: absolute;
+  width: 13.84%;
+  height: 24.61%;
+  top: -389.37%;
+  left: 17.58%;
+}
+
+.frame .vector-5 {
+  position: absolute;
+  width: 11.90%;
+  height: 27.06%;
+  top: -389.37%;
+  left: 17.58%;
+}
+
+.frame .khung-4 {
+  position: absolute;
+  top: 7365px;
+  left: -812px;
+  width: 3558px;
+  height: 1249px;
+}
+
+.frame .mask-group-3 {
+  position: absolute;
+  top: -7169px;
+  left: 627px;
+  width: 818px;
+  height: 818px;
+}
+
+.frame .element {
+  position: absolute;
+  width: 22.79%;
+  top: -7169px;
+  left: 17.62%;
+  height: 456px;
+  object-fit: cover;
+}
+
+.frame .image-2 {
+  position: absolute;
+  top: -7169px;
+  left: 627px;
+  width: 725px;
+  height: 544px;
+  object-fit: cover;
+}
+
+.frame .group-wrapper {
+  position: absolute;
+  top: 8614px;
+  left: -812px;
+  width: 3558px;
+  height: 1129px;
+  display: flex;
+}
+
+.frame .group-3 {
+  margin-top: -8418px;
+  width: 1453.91px;
+  height: 866px;
+  margin-left: 627px;
+}
+
+.frame .khung-5 {
+  position: absolute;
+  top: 9740px;
+  left: -812px;
+  width: 3558px;
+  height: 1537px;
+}
+
+.frame .nen-wrapper {
+  position: absolute;
+  top: 135px;
+  left: 806px;
+  width: 1924px;
+  height: 843px;
+  display: flex;
+}
+
+.frame .nen {
+  margin-top: -9679px;
+  width: 1920px;
+  height: 489px;
+  margin-left: -179px;
+  object-fit: cover;
+}
+
+.frame .nen-2 {
+  position: absolute;
+  top: -9544px;
+  left: 627px;
+  width: 1920px;
+  height: 354px;
+}
+
+.frame .image-3 {
+  position: absolute;
+  top: -9544px;
+  left: 627px;
+  width: 640px;
+  height: 1001px;
+}
+
+.frame .image-4 {
+  position: absolute;
+  top: -9544px;
+  left: 627px;
+  width: 372px;
+  height: 869px;
+}
+
+.frame .vector-6 {
+  position: absolute;
+  top: -9544px;
+  left: 627px;
+  width: 240px;
+  height: 62px;
+}
+
+.frame .mask-group-4 {
+  position: absolute;
+  top: -9544px;
+  left: 627px;
+  width: 162px;
+  height: 33px;
+}
+
+.frame .mask-group-5 {
+  position: absolute;
+  top: -9544px;
+  left: 627px;
+  width: 147px;
+  height: 30px;
+}
+
+.frame .khung-6 {
+  position: absolute;
+  top: 11286px;
+  left: -821px;
+  width: 3576px;
+  height: 2535px;
+}
+
+.frame .mask-group-6 {
+  position: absolute;
+  top: -11090px;
+  left: 636px;
+  width: 727px;
+  height: 727px;
+}
+
+.frame .mask-group-7 {
+  position: absolute;
+  top: -11090px;
+  left: 636px;
+  width: 506px;
+  height: 610px;
+}
+
+.frame .image-5 {
+  position: absolute;
+  top: -11090px;
+  left: 636px;
+  width: 519px;
+  height: 610px;
+}
+
+.frame .element-2 {
+  position: absolute;
+  top: 1231px;
+  left: 1583px;
+  width: 397px;
+  height: 549px;
+}
+
+.frame .element-3 {
+  position: absolute;
+  top: 1230px;
+  left: calc(50.00% - 653px);
+  width: 397px;
+  height: 549px;
+}
+
+.frame .element-4 {
+  position: absolute;
+  top: 1231px;
+  left: 2023px;
+  width: 397px;
+  height: 549px;
+}
+
+.frame .element-5 {
+  position: absolute;
+  top: 1818px;
+  left: 1138px;
+  width: 394px;
+  height: 545px;
+}
+
+.frame .element-6 {
+  position: absolute;
+  top: 1817px;
+  left: 2024px;
+  width: 397px;
+  height: 549px;
+}
+
+.frame .vector-7 {
+  position: absolute;
+  width: 2.52%;
+  height: 3.55%;
+  top: -437.48%;
+  left: 17.79%;
+}
+
+.frame .khung-7 {
+  position: absolute;
+  top: 13821px;
+  left: -821px;
+  width: 3576px;
+  height: 2293px;
+}
+
+.frame .group-4 {
+  position: absolute;
+  top: -13625px;
+  left: 636px;
+  width: 1924px;
+  height: 843px;
+}
+
+.frame .group-5 {
+  position: absolute;
+  top: -13625px;
+  left: 636px;
+  width: 737px;
+  height: 540px;
+}
+
+.frame .vector-8 {
+  position: absolute;
+  width: 2.52%;
+  height: 3.92%;
+  top: -594.20%;
+  left: 17.79%;
+}
+
+.frame .group-6 {
+  position: absolute;
+  top: -13625px;
+  left: calc(50.00% - 1152px);
+  width: 1690px;
+  height: 72px;
+}
+
+.frame .ellipse-2 {
+  position: absolute;
+  top: -13625px;
+  left: calc(50.00% - 1152px);
+  width: 308px;
+  height: 308px;
+}
+
+.frame .group-7 {
+  position: absolute;
+  top: -13625px;
+  left: calc(50.00% - 1152px);
+  width: 120px;
+  height: 28px;
+}
+
+.frame .khung-8 {
+  position: absolute;
+  top: 16114px;
+  left: -821px;
+  width: 3576px;
+  height: 1417px;
+}
+
+.frame .mask-group-8 {
+  position: absolute;
+  top: -15918px;
+  left: 636px;
+  width: 1942px;
+  height: 1382px;
+}
+
+.frame .image-6 {
+  position: absolute;
+  top: -15918px;
+  left: 636px;
+  width: 838px;
+  height: 33px;
+}
+
+.frame .image-7 {
+  position: absolute;
+  top: -15918px;
+  left: 636px;
+  width: 26px;
+  height: 26px;
+}
+
+.frame .khung-9 {
+  position: absolute;
+  top: 17531px;
+  left: -821px;
+  width: 3576px;
+  height: 1492px;
+}
+
+.frame .vinhomes-ocean-park {
+  position: absolute;
+  top: -17335px;
+  left: 636px;
+  width: 835px;
+  height: 521px;
+}
+
+.frame .vector-9 {
+  position: absolute;
+  top: -17335px;
+  left: 636px;
+  width: 866px;
+  height: 463px;
+}
+
+.frame .vector-10 {
+  position: absolute;
+  top: -17335px;
+  left: 636px;
+  width: 860px;
+  height: 465px;
+}
+
+.frame .element-7 {
+  position: absolute;
+  top: -17335px;
+  left: 636px;
+  width: 1037px;
+  height: 589px;
+  object-fit: cover;
+}
+
+.frame .image-8 {
+  position: absolute;
+  top: -17335px;
+  left: 636px;
+  width: 1048px;
+  height: 589px;
+  object-fit: cover;
+}
+
+.frame .group-8 {
+  position: absolute;
+  top: 19549px;
+  left: calc(50.00% - 1789px);
+  width: 3585px;
+  height: 451px;
+}
+
+.frame .rectangle {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 1792px);
+  width: 3577px;
+  height: 451px;
+  background-color: #f2f0e7;
+}
+
+.frame .text-wrapper-2 {
+  position: absolute;
+  top: 109px;
+  left: 920px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 111px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.frame .text-wrapper-3 {
+  position: absolute;
+  top: 244px;
+  left: 920px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 47px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.frame .rectangle-2 {
+  position: absolute;
+  top: 194px;
+  left: 2086px;
+  width: 308px;
+  height: 73px;
+  background-color: #ffffff;
+  border-radius: 48px;
+}
+
+.frame .rectangle-3 {
+  position: absolute;
+  top: 194px;
+  left: 2423px;
+  width: 228px;
+  height: 73px;
+  background-color: #3d3d3d;
+  border-radius: 48px;
+}
+
+.frame .text-wrapper-4 {
+  position: absolute;
+  top: 211px;
+  left: 2192px;
+  width: 153px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 30px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.frame .text-wrapper-5 {
+  position: absolute;
+  top: 211px;
+  left: 2475px;
+  width: 123px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.frame .arrow {
+  position: absolute;
+  top: 216px;
+  left: 2126px;
+  width: 42px;
+  height: 29px;
+}
